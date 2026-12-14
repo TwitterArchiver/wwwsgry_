@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1687116360814637056",
+    "conversation_id": "2112057409309147318",
+    "created_at": "2026-10-19T05:45:01.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T06:45:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112057409309147318"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kong_hank/stat…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/kong_hank/status/2111838509388472419",
+          "start": 5,
+          "url": "https://t.co/wTVk70dpG1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112057409309147318",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111838509388472419",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这期坏了 https://t.co/wTVk70dpG1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1179,
+        "media_key": "3_2111838499091496962",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7B7QlXwAIQAbo.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687116360814637056",
+        "conversation_id": "2112057409309147318",
+        "created_at": "2026-10-19T05:45:01.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T06:45:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112057409309147318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kong_hank/stat…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/kong_hank/status/2111838509388472419",
+              "start": 5,
+              "url": "https://t.co/wTVk70dpG1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112057409309147318",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111838509388472419",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这期坏了 https://t.co/wTVk70dpG1"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111838499091496962"
+          ]
+        },
+        "author_id": "722248615716978688",
+        "conversation_id": "2111838509388472419",
+        "created_at": "2026-10-18T15:15:11.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111838509388472419"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VCKziAlUGl",
+              "end": 42,
+              "expanded_url": "https://x.com/Kong_Hank/status/2111838509388472419/photo/1",
+              "media_key": "3_2111838499091496962",
+              "start": 19,
+              "url": "https://t.co/VCKziAlUGl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111838509388472419",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111838499091496962"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 67,
+          "impression_count": 23106,
+          "like_count": 733,
+          "quote_count": 16,
+          "reply_count": 31,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "“没关系，孩子，都过去了，都过去了” https://t.co/VCKziAlUGl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T15:01:28.000Z",
+        "description": "逃生舱 @zZxy6987",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "zZxy6987"
+              }
+            ]
+          }
+        },
+        "id": "1687116360814637056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112057409309147318",
+        "name": "梣🍂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687116360814637056/1785764623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093353800346251264/u_nXETdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 1006,
+          "like_count": 17761,
+          "listed_count": 5,
+          "media_count": 666,
+          "tweet_count": 7248
+        },
+        "url": "",
+        "username": "wwwsgry_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-19T02:21:03.000Z",
+        "description": "赛博乐子人，民办诗人，喜欢鼓捣点SI，不嘴臭不站队。\n备用：@AkiraKey1123",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 30,
+                "username": "AkiraKey1123"
+              }
+            ]
+          }
+        },
+        "id": "722248615716978688",
+        "is_identity_verified": false,
+        "location": "Uranus",
+        "most_recent_tweet_id": "2112018146861170993",
+        "name": "清郎",
+        "pinned_tweet_id": "2108924167173390611",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/722248615716978688/1791765366",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1998005078113095680/QHJ0qXyl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5519,
+          "following_count": 4982,
+          "like_count": 6780,
+          "listed_count": 8,
+          "media_count": 1665,
+          "tweet_count": 21212
+        },
+        "url": "",
+        "username": "Kong_Hank",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

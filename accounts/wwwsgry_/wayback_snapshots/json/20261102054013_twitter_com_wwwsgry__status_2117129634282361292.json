@@ -1,0 +1,212 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1687116360814637056",
+    "conversation_id": "2117129634282361292",
+    "created_at": "2026-11-02T05:40:13.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T06:40:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117129634282361292"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1849625626812272640",
+          "start": 3,
+          "username": "Sevive0715"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117129634282361292",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 41
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116832179942789129",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sevive0715: 我觉得蹭蹭是特别亲密第一种行为，手背蹭蹭，脸贴脸，膝盖，胳膊，比亲吻什么亲密多了\n然后我超级喜欢脸贴脸"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687116360814637056",
+        "conversation_id": "2117129634282361292",
+        "created_at": "2026-11-02T05:40:13.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T06:40:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117129634282361292"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1849625626812272640",
+              "start": 3,
+              "username": "Sevive0715"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117129634282361292",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 41
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116832179942789129",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sevive0715: 我觉得蹭蹭是特别亲密第一种行为，手背蹭蹭，脸贴脸，膝盖，胳膊，比亲吻什么亲密多了\n然后我超级喜欢脸贴脸"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849625626812272640",
+        "conversation_id": "2116832179942789129",
+        "created_at": "2026-11-01T09:58:15.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T10:58:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116832179942789129"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116832179942789129",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 9362,
+          "like_count": 431,
+          "quote_count": 6,
+          "reply_count": 33,
+          "retweet_count": 41
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得蹭蹭是特别亲密第一种行为，手背蹭蹭，脸贴脸，膝盖，胳膊，比亲吻什么亲密多了\n然后我超级喜欢脸贴脸"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T15:01:28.000Z",
+        "description": "逃生舱 @zZxy6987",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "zZxy6987"
+              }
+            ]
+          }
+        },
+        "id": "1687116360814637056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117129634282361292",
+        "name": "梣🍂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687116360814637056/1785764623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093353800346251264/u_nXETdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 780,
+          "following_count": 1005,
+          "like_count": 17767,
+          "listed_count": 5,
+          "media_count": 669,
+          "tweet_count": 7262
+        },
+        "url": "",
+        "username": "wwwsgry_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-25T01:34:57.000Z",
+        "description": "能被看到的只是我想让你看到的样子",
+        "id": "1849625626812272640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116943055131717636",
+        "name": "拾月",
+        "pinned_tweet_id": "2115843486687875088",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849625626812272640/1757662236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971246567572283392/6JAht_Pc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 58,
+          "like_count": 162,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 1283
+        },
+        "url": "",
+        "username": "Sevive0715",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

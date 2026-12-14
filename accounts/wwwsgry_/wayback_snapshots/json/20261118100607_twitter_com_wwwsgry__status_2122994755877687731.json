@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122894263944159232"
+      ],
+      "media_source_tweet_id": [
+        "2122894278674563432"
+      ]
+    },
+    "author_id": "1687116360814637056",
+    "conversation_id": "2122994755877687731",
+    "created_at": "2026-11-18T10:06:07.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T11:06:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122994755877687731"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1547020655740080128",
+          "start": 3,
+          "username": "H_galgame"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/wjMDMj7DdS",
+          "end": 38,
+          "expanded_url": "https://x.com/H_galgame/status/2122894278674563432/photo/1",
+          "media_key": "3_2122894263944159232",
+          "start": 15,
+          "url": "https://t.co/wjMDMj7DdS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122994755877687731",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2122894263944159232"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122894278674563432",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @H_galgame: https://t.co/wjMDMj7DdS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1334,
+        "media_key": "3_2122894263944159232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXYJFeIbIAA7dED.jpg",
+        "width": 1919
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122894263944159232"
+          ],
+          "media_source_tweet_id": [
+            "2122894278674563432"
+          ]
+        },
+        "author_id": "1687116360814637056",
+        "conversation_id": "2122994755877687731",
+        "created_at": "2026-11-18T10:06:07.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T11:06:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122994755877687731"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1547020655740080128",
+              "start": 3,
+              "username": "H_galgame"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/wjMDMj7DdS",
+              "end": 38,
+              "expanded_url": "https://x.com/H_galgame/status/2122894278674563432/photo/1",
+              "media_key": "3_2122894263944159232",
+              "start": 15,
+              "url": "https://t.co/wjMDMj7DdS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122994755877687731",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122894263944159232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122894278674563432",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @H_galgame: https://t.co/wjMDMj7DdS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122894263944159232"
+          ]
+        },
+        "author_id": "1547020655740080128",
+        "conversation_id": "2122894278674563432",
+        "created_at": "2026-11-18T03:26:52.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122894278674563432"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wjMDMj7DdS",
+              "end": 23,
+              "expanded_url": "https://x.com/H_galgame/status/2122894278674563432/photo/1",
+              "media_key": "3_2122894263944159232",
+              "start": 0,
+              "url": "https://t.co/wjMDMj7DdS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122894278674563432",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122894263944159232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 4231,
+          "like_count": 231,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/wjMDMj7DdS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T15:01:28.000Z",
+        "description": "逃生舱 @zZxy6987",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "zZxy6987"
+              }
+            ]
+          }
+        },
+        "id": "1687116360814637056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122994755877687731",
+        "name": "梣🍂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687116360814637056/1785764623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093353800346251264/u_nXETdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 776,
+          "following_count": 1001,
+          "like_count": 17756,
+          "listed_count": 5,
+          "media_count": 671,
+          "tweet_count": 7276
+        },
+        "url": "",
+        "username": "wwwsgry_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-13T00:50:57.000Z",
+        "description": "男，怨世的伪善者，健忘的家伙。\n想要朋友？大概是个笨蛋傲娇。\n希望大家都能找到属于自己的真爱呢。\n\n问答箱https://t.co/qFhVEYT5L7",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/hy3129342449",
+                "end": 76,
+                "expanded_url": "https://ngl.link/hy3129342449",
+                "start": 53,
+                "url": "https://t.co/qFhVEYT5L7"
+              }
+            ]
+          }
+        },
+        "id": "1547020655740080128",
+        "is_identity_verified": false,
+        "location": "哈尔滨",
+        "most_recent_tweet_id": "2122976096400572627",
+        "name": "阿輝先生",
+        "pinned_tweet_id": "1788435902139945017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1547020655740080128/1730608887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1977243309082083328/Vbn7lhde_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 936,
+          "following_count": 715,
+          "like_count": 22685,
+          "listed_count": 2,
+          "media_count": 6229,
+          "tweet_count": 14426
+        },
+        "url": "",
+        "username": "H_galgame",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118259518857748480",
+        "3_2118259527128875008"
+      ],
+      "media_source_tweet_id": [
+        "2118259535190126613",
+        "2118259535190126613"
+      ]
+    },
+    "author_id": "1687116360814637056",
+    "conversation_id": "2118570014618067455",
+    "created_at": "2026-11-06T05:03:47.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:03:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118570014618067455"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2112054326441177088",
+          "start": 3,
+          "username": "1018_Seele"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cjkmzQAJQl",
+          "end": 48,
+          "expanded_url": "https://x.com/1018_Seele/status/2118259535190126613/photo/1",
+          "media_key": "3_2118259518857748480",
+          "start": 25,
+          "url": "https://t.co/cjkmzQAJQl"
+        },
+        {
+          "display_url": "pic.x.com/cjkmzQAJQl",
+          "end": 48,
+          "expanded_url": "https://x.com/1018_Seele/status/2118259535190126613/photo/1",
+          "media_key": "3_2118259527128875008",
+          "start": 25,
+          "url": "https://t.co/cjkmzQAJQl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118570014618067455",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2118259518857748480"
+      },
+      {
+        "media_key": "3_2118259527128875008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 97
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118259535190126613",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @1018_Seele: 要的就是大姐姐😋 https://t.co/cjkmzQAJQl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1444,
+        "media_key": "3_2118259518857748480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWRzzObIAAhKnC.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1719,
+        "media_key": "3_2118259527128875008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWWR0SCagAAXNcm.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118259518857748480",
+            "3_2118259527128875008"
+          ],
+          "media_source_tweet_id": [
+            "2118259535190126613",
+            "2118259535190126613"
+          ]
+        },
+        "author_id": "1687116360814637056",
+        "conversation_id": "2118570014618067455",
+        "created_at": "2026-11-06T05:03:47.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:03:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118570014618067455"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2112054326441177088",
+              "start": 3,
+              "username": "1018_Seele"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cjkmzQAJQl",
+              "end": 48,
+              "expanded_url": "https://x.com/1018_Seele/status/2118259535190126613/photo/1",
+              "media_key": "3_2118259518857748480",
+              "start": 25,
+              "url": "https://t.co/cjkmzQAJQl"
+            },
+            {
+              "display_url": "pic.x.com/cjkmzQAJQl",
+              "end": 48,
+              "expanded_url": "https://x.com/1018_Seele/status/2118259535190126613/photo/1",
+              "media_key": "3_2118259527128875008",
+              "start": 25,
+              "url": "https://t.co/cjkmzQAJQl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118570014618067455",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118259518857748480"
+          },
+          {
+            "media_key": "3_2118259527128875008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 97
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118259535190126613",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @1018_Seele: 要的就是大姐姐😋 https://t.co/cjkmzQAJQl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118259518857748480",
+            "3_2118259527128875008"
+          ]
+        },
+        "author_id": "2112054326441177088",
+        "conversation_id": "2118259535190126613",
+        "created_at": "2026-11-05T08:30:03.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:30:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118259535190126613"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cjkmzQAJQl",
+              "end": 32,
+              "expanded_url": "https://x.com/1018_Seele/status/2118259535190126613/photo/1",
+              "media_key": "3_2118259518857748480",
+              "start": 9,
+              "url": "https://t.co/cjkmzQAJQl"
+            },
+            {
+              "display_url": "pic.x.com/cjkmzQAJQl",
+              "end": 32,
+              "expanded_url": "https://x.com/1018_Seele/status/2118259535190126613/photo/1",
+              "media_key": "3_2118259527128875008",
+              "start": 9,
+              "url": "https://t.co/cjkmzQAJQl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118259535190126613",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2118259518857748480"
+          },
+          {
+            "media_key": "3_2118259527128875008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 218,
+          "impression_count": 33450,
+          "like_count": 1773,
+          "quote_count": 13,
+          "reply_count": 47,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "要的就是大姐姐😋 https://t.co/cjkmzQAJQl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T15:01:28.000Z",
+        "description": "逃生舱 @zZxy6987",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "zZxy6987"
+              }
+            ]
+          }
+        },
+        "id": "1687116360814637056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118570014618067455",
+        "name": "梣🍂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687116360814637056/1785764623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093353800346251264/u_nXETdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 780,
+          "following_count": 1005,
+          "like_count": 17757,
+          "listed_count": 5,
+          "media_count": 669,
+          "tweet_count": 7265
+        },
+        "url": "",
+        "username": "wwwsgry_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-19T05:34:44.000Z",
+        "description": "08大叔｜抽象｜二次元｜二游仙人｜现实社恐｜喜欢交网友｜轻微双相｜对所有事物都抱有善意｜厨了六年希儿😋\n一个孤独的老人在互联网的大海中冲浪\n会是好男孩吗？会的吧……大概，嗯。",
+        "id": "2112054326441177088",
+        "is_identity_verified": false,
+        "location": "量子之海",
+        "most_recent_tweet_id": "2118562341436674077",
+        "name": "Seele",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2112054326441177088/1793046094",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114814717978124288/CJ5LEJAh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 694,
+          "like_count": 168,
+          "listed_count": 0,
+          "media_count": 103,
+          "tweet_count": 1068
+        },
+        "url": "",
+        "username": "1018_Seele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

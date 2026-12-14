@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1687116360814637056",
+    "conversation_id": "2111778782105526706",
+    "created_at": "2026-10-18T18:06:14.000Z",
+    "display_text_range": [
+      11,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T19:06:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111881556835070429"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1803370127041191942",
+          "start": 0,
+          "username": "cheansnow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111881556835070429",
+    "in_reply_to_user_id": "1803370127041191942",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111778782105526706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@cheansnow ？？这是何意味"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2622,
+        "media_key": "3_2111778608452972544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU6LdKkbsAAmzDi.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687116360814637056",
+        "conversation_id": "2111778782105526706",
+        "created_at": "2026-10-18T18:06:14.000Z",
+        "display_text_range": [
+          11,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T19:06:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111881556835070429"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1803370127041191942",
+              "start": 0,
+              "username": "cheansnow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111881556835070429",
+        "in_reply_to_user_id": "1803370127041191942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111778782105526706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@cheansnow ？？这是何意味"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111778608452972544"
+          ]
+        },
+        "author_id": "1803370127041191942",
+        "conversation_id": "2111778782105526706",
+        "created_at": "2026-10-18T11:17:51.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:17:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111778782105526706"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/X8yzBwDwOV",
+              "end": 31,
+              "expanded_url": "https://x.com/cheansnow/status/2111778782105526706/photo/1",
+              "media_key": "3_2111778608452972544",
+              "start": 8,
+              "url": "https://t.co/X8yzBwDwOV"
+            },
+            {
+              "display_url": "x.com/cheansnow/stat…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/cheansnow/status/2111511713141154215",
+              "start": 32,
+              "url": "https://t.co/rU6JN0UzX1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111778782105526706",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111778608452972544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 733,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111511713141154215",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "神经病 已拉黑 https://t.co/X8yzBwDwOV https://t.co/rU6JN0UzX1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T15:01:28.000Z",
+        "description": "逃生舱 @zZxy6987",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "zZxy6987"
+              }
+            ]
+          }
+        },
+        "id": "1687116360814637056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111881556835070429",
+        "name": "梣🍂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687116360814637056/1785764623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093353800346251264/u_nXETdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 784,
+          "following_count": 1006,
+          "like_count": 17757,
+          "listed_count": 5,
+          "media_count": 666,
+          "tweet_count": 7245
+        },
+        "url": "",
+        "username": "wwwsgry_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-19T10:12:08.000Z",
+        "description": "Apogee. / INFP-T",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/apogee26549",
+                "end": 23,
+                "expanded_url": "https://ngl.link/apogee26549",
+                "start": 0,
+                "url": "https://t.co/1PHLNCWbEM"
+              }
+            ]
+          }
+        },
+        "id": "1803370127041191942",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111881235622724057",
+        "name": "Chean",
+        "pinned_tweet_id": "2082350991241056698",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1803370127041191942/1781586334",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082033097537982464/EeE-ZpPq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 178,
+          "like_count": 19962,
+          "listed_count": 0,
+          "media_count": 126,
+          "tweet_count": 1138
+        },
+        "url": "https://t.co/1PHLNCWbEM",
+        "username": "cheansnow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

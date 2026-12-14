@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1687116360814637056",
+    "conversation_id": "2120581113748000936",
+    "created_at": "2026-11-11T18:15:10.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T19:15:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120581113748000936"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2049447177601372160",
+          "start": 3,
+          "username": "Cider777777"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120581113748000936",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 66
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120510370096054490",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cider777777: 我们一起钻进被窝吧。\n\n我的小被窝香香的，有沐浴露、柔顺剂，还有身体乳的味道。我把它捂得暖暖的。关上灯，和你一起把被子拉过头顶，被子里黑黑的，我看不清你的脸，你也看不清我的表情，但你和我的眼睛都亮亮的。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1687116360814637056",
+        "conversation_id": "2120581113748000936",
+        "created_at": "2026-11-11T18:15:10.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T19:15:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120581113748000936"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2049447177601372160",
+              "start": 3,
+              "username": "Cider777777"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120581113748000936",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 66
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120510370096054490",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cider777777: 我们一起钻进被窝吧。\n\n我的小被窝香香的，有沐浴露、柔顺剂，还有身体乳的味道。我把它捂得暖暖的。关上灯，和你一起把被子拉过头顶，被子里黑黑的，我看不清你的脸，你也看不清我的表情，但你和我的眼睛都亮亮的。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2049447177601372160",
+        "conversation_id": "2120510370096054490",
+        "created_at": "2026-11-11T13:34:04.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:34:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120510370096054490"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120510370096054490",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我们一起钻进被窝吧。\n\n我的小被窝香香的，有沐浴露、柔顺剂，还有身体乳的味道。我把它捂得暖暖的。关上灯，和你一起把被子拉过头顶，被子里黑黑的，我看不清你的脸，你也看不清我的表情，但你和我的眼睛都亮亮的。\n\n我钻进你怀里，仰头看着你，亲亲你的下巴。氧气不是很足，我不确定此刻的感觉是幸福还是有一点点缺氧，总之我晕乎乎的。于是我亲亲你的唇角、你的脸蛋、你的鼻尖、你的眼睛。\n\n我把脑袋埋在你的颈窝，跟你小声说悄悄话。说你闻起来香香的，说你怎么不抱抱我，问你最近有没有烦心事没和我讲。说我好喜欢你，我好想你，哪怕此时在你怀里，我也好想你。\n\n你把我抱进怀里，要和我接吻。我偏过头躲开。明知道黑漆漆的被子里你看不见我，但我还是伸手覆住你的眼睛，我轻轻的吻你，细密的咬你的唇，又怕咬痛你，所以像小猫一样舔一舔你。\n\n怎么能让你主动亲我呀。我要主动亲亲你呀。\n\n我好喜欢好喜欢你呀。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 11648,
+          "like_count": 468,
+          "quote_count": 12,
+          "reply_count": 18,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "我们一起钻进被窝吧。\n\n我的小被窝香香的，有沐浴露、柔顺剂，还有身体乳的味道。我把它捂得暖暖的。关上灯，和你一起把被子拉过头顶，被子里黑黑的，我看不清你的脸，你也看不清我的表情，但你和我的眼睛都亮亮的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-08-03T15:01:28.000Z",
+        "description": "逃生舱 @zZxy6987",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "zZxy6987"
+              }
+            ]
+          }
+        },
+        "id": "1687116360814637056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120581113748000936",
+        "name": "梣🍂",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1687116360814637056/1785764623",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093353800346251264/u_nXETdR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 779,
+          "following_count": 1005,
+          "like_count": 17759,
+          "listed_count": 5,
+          "media_count": 670,
+          "tweet_count": 7268
+        },
+        "url": "",
+        "username": "wwwsgry_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-29T11:18:38.000Z",
+        "description": "人生若有新体验 你别拒绝",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/cider7777771",
+                "end": 23,
+                "expanded_url": "https://ngl.link/cider7777771",
+                "start": 0,
+                "url": "https://t.co/Y0aL8cXzoa"
+              }
+            ]
+          }
+        },
+        "id": "2049447177601372160",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120510370096054490",
+        "name": "puppy777777",
+        "pinned_tweet_id": "2109296661801627788",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2049447177601372160/1793597558",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106929687016710144/TG8CEO4E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7330,
+          "following_count": 0,
+          "like_count": 3893,
+          "listed_count": 8,
+          "media_count": 0,
+          "tweet_count": 1543
+        },
+        "url": "https://t.co/Y0aL8cXzoa",
+        "username": "Cider777777",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
